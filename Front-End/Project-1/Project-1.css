@@ -1,0 +1,1160 @@
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+
+@font-face {
+    font-family: "Playfair Display";
+    src: url("Fonts/PlayfairDisplay-Regular.ttf");
+    font-weight: 400;
+}
+
+@font-face {
+    font-family: "Playfair Display";
+    src: url("Fonts/PlayfairDisplay-Bold.ttf");
+    font-weight: 700;
+}
+
+@font-face {
+    font-family: "Lato";
+    src: url("Fonts/Lato-Regular.ttf");
+    font-weight: 400;
+}
+
+@font-face {
+    font-family: "Lato";
+    src: url("Fonts/Lato-Bold.ttf");
+    font-weight: 700;
+}
+
+@font-face {
+    font-family: "Lato";
+    src: url("Fonts/Lato-Light.ttf");
+    font-weight: 300;
+}
+/*----------------header--------------*/
+
+.header{
+    width: 100%;
+    height: 60px;
+    background-color: rgba(216, 158, 168, 0.7);
+    position: fixed;
+    top: 0;
+    z-index: 20;
+    
+}
+.img-header{
+    width: 55px;
+    height: 55px;
+    float: left;
+    margin-left: 10px;
+    margin-top: 3px;
+}
+
+.icon-header{
+    float: left;
+    position: relative;
+}
+
+input{
+    float: left;
+    width: 250px;
+    height: 30px;
+    margin-top: 15px;
+    margin-left: 25px;
+    border: none;
+    padding-left:40px;
+    padding-right: 20px;
+    border-radius: 12px;
+    position: absolute;
+    z-index: 1;
+}
+
+.i-header{
+position: absolute;
+z-index: 2;
+top: 23;
+left: 40;
+color: rgb(64, 49, 53);
+}
+
+.lis-header{
+    float:right;
+    margin-right: 50px;
+    margin-top: 20px;
+    
+    
+}
+
+.lis-header li{
+    display: inline-block;
+    margin-right: 25px;
+}
+
+.lis-header li a{
+    text-decoration: none;
+    font-family: "Lato", sans-serif;
+    font-weight: 600;
+    color: #765159;
+    font-size: 17px;
+    font-weight: 600;
+}
+.blog{
+    position: relative;
+}
+
+.blog:hover .drop-down{
+    visibility: visible;
+}
+
+.drop-down{
+    width: 200px;
+    height: 140px;
+    background-color: white;
+    border-radius: 13px;
+    top: 99%;
+    left: 0;
+    position: absolute;
+    z-index: 2;
+    visibility: hidden;
+}
+
+.drop-down li{
+    margin-left:20px;
+    margin-top: 20;
+
+}
+
+.drop-down li a{
+color:rgb(197, 143, 152);
+}
+
+.drop-item::after{
+content: "";
+position: absolute;
+
+width:0;
+height: 0;
+
+bottom: 0;
+left: 0;
+background-color: rgb(166,109,120);
+}
+
+.drop-item:hover::after{
+width: 100%;
+height: 2px;
+transition: 1s;
+}
+
+.drop-item{
+    position: relative;
+}
+.home::after{
+content: "";
+position: absolute;
+
+width:0;
+height: 0;
+
+bottom: 0;
+left: 0;
+background-color: rgb(166,109,120);
+}
+.home:hover::after{
+width: 100%;
+height: 2px;
+transition: 1s;
+}
+
+.home{
+    position: relative;
+    
+}
+
+/*--------------------- Front page----------------------- */
+
+.front-page{
+    background-image: url(images/background1.jpeg);
+    width: 100%;
+    height: 672px;
+    margin-top: 60px;
+    position: relative;
+    z-index: 1;
+}
+.front-parent{
+    position: absolute;
+    text-align: center;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background-color: rgb(116, 90, 94,0.5);
+    z-index: 2;
+    padding-top: 220px;
+}
+.front-h{
+    color: #F8EEEA;
+    font-size: 40px;
+    margin-bottom: 10px;
+    font-family: "Playfair Display";
+    font-weight: 700;
+}
+.front-p{
+    
+    line-height: 23px;
+    color: #F8EEEA;
+    font-size: 17px;
+    font-family: "Lato", sans-serif;
+    font-weight: 400;
+}
+
+.btn1-front-page{
+    width: 120px;
+    height: 50px;
+    margin-top: 25px;
+    color: #765159;
+    background-color: #F8EEEA;
+    border: 1px solid #765159;
+    border-radius: 10px;
+    font-family: "Lato", sans-serif;
+    font-weight: 700;
+    font-size: 16px;
+    margin-right: 15px;
+    
+}
+
+.btn2-front-page{
+    width: 120px;
+    height: 50px;
+    margin-top: 25px;
+    color:#F8EEEA ;
+    background-color: #765159;
+    border:none;
+    border-radius: 10px;
+    font-family: "Lato", sans-serif;
+    font-weight: 700;
+    font-size: 16px;
+}
+
+
+.front-page button:hover{
+    opacity: 0.5;
+}
+
+
+
+
+/*---------------- Welcome------------------- */
+
+.welcome-container{
+    width: 80%;
+    margin: 150px auto;
+}
+
+.welcome-parent{
+    overflow: auto;
+    margin-top: 80px;
+}
+
+.welcome-h{
+    margin-top: 100px;
+    color: #000000;
+    text-align: center;
+    font-family: "Playfair Display";
+    font-weight: 700;
+    font-size: 27px;
+}
+.welcome-container .line{
+    margin: 5px auto;
+    height: 3px;
+    width: 90px;
+    background-color: rgb(175, 126, 134) ;
+
+}
+
+.wel-card{
+    position: relative;
+    width: 30%;
+    height: 250px;
+    float:left;
+    text-align: center;
+    border: 2px solid #A66D78;
+    border-radius: 15px;
+    padding-top: 35px;
+    background-color: white;
+    z-index: 1;
+}
+.wel-item{
+    position: absolute;
+    z-index: 2;
+}
+
+.wel-item i{
+    color: #A66D78;
+}
+
+.wel-item h3{
+    color: #765159;
+    margin-top: 20px;
+    font-family: "Playfair Display";
+    font-weight: 700;
+}
+
+.wel-item p{
+    margin-top: 20px;
+    font-size: 17px;
+    line-height: 25px;
+    color: #6F6662;
+    font-family: "Lato", sans-serif;
+    font-weight: 400;
+
+}
+
+.wel-item a{
+    display: inline-block;
+    margin-top: 30px;
+    text-decoration: none;
+    font-weight: 700;
+    color: #765159;
+    font-family: "Lato", sans-serif;
+    font-weight: 700;
+}
+.card2{
+    margin: 0 5%;
+}
+
+.wel-card::after{
+content: "";
+position: absolute;
+
+width:0;
+height: 0;
+
+bottom: 0;
+left: 0;
+background-color: #E8DCD6;
+border-radius: 15px;
+}
+.wel-card:hover::after{
+width: 100%;
+height: 100%;
+transition: 1s;
+}
+
+.wel-item:hover h3{
+    color: #4b3036;
+}
+
+.wel-item:hover p{
+    color: #413b38;
+}
+
+
+/*---------------- Features ------------------- */
+
+.features-container{
+    width: 100%;
+    height: 1000px;
+    padding-top: 70px;
+    background-color: rgb(234, 206, 211);
+    text-align: center;
+}
+
+.feature-h{
+    font-size: 27px;
+    font-family: "Playfair Display";
+    font-weight: 700;
+}
+
+.line-features{
+    margin:10 auto 100px  auto;
+    background-color:rgb(175, 126, 134) ;
+    height: 3px;
+    width: 90px;
+}
+
+.features-parent{
+    width: 85%;
+    margin: 0 auto;
+    overflow: auto;
+}
+
+.parent2{
+    margin-top: 25px;
+}
+
+.features-item{
+    float: left;
+    width: 32%;
+    position: relative;
+    text-align: center;
+    
+}
+
+
+
+
+.features-icons h2{
+    margin-top:90px;
+    margin-bottom:10px;
+    font-size: 28px;
+    color: #f7e9ec;
+    font-family: "Playfair Display";
+    font-weight: 700;
+}
+
+.features-icons h4{
+    
+    margin-bottom: 10px;
+    color: #f7e9ec;
+    font-family: "Lato", sans-serif;
+    font-weight: 400;
+}
+
+.features-icons a{
+display:inline-block;
+color: #765159;
+width: 25px;
+height: 21px;
+background-color: #e9dde0;
+border-radius: 5px;
+}
+
+.features-icons i{
+    line-height: 21px;
+}
+
+.features-item2{
+    margin: 0 2%;
+}
+
+
+.features-img{
+    width: 100%;
+    border-radius: 10px;
+}
+
+.features-icons{
+position: absolute;
+top: 0; 
+bottom:0; 
+left:0; 
+right:0;
+background-color: #764d5569;
+visibility: hidden;
+border-radius: 10px;
+}
+
+.features-item:hover .features-icons{
+    visibility: visible;
+}
+
+/*----------------------- Offer---------------------*/
+
+.container-offer{
+    width:100%;
+    padding-top: 80px;
+}
+.offer-h{
+    font-size: 28px;
+    text-align: center;
+    font-family: "Playfair Display";
+    font-weight: 700;
+}
+.offer-line{
+    margin:10 auto 70px  auto;
+    background-color:rgb(175, 126, 134) ;
+    height: 3px;
+    width: 60px;
+}
+
+.offer-parent{
+    width: 100%;
+    overflow:auto;
+    margin-top: 40px;
+}
+
+.offer-card{
+float: left;
+width: 25%;
+height: 200px;
+padding: 25px 15px 0 0;
+border: 1px solid rgb(157, 114, 121);
+border-radius: 15px;
+position: relative;
+z-index: 1;
+}
+
+.offer-card2{
+    margin: 0 5%;
+}
+
+.offer-card1{
+    margin-left: 7.5%;
+}
+
+.offer-item{
+    position: absolute;
+    z-index: 2;
+}
+
+.offer-item-icon{
+padding-left: 10px;
+}
+
+.offer-item-icon h3{
+    color: #765159;
+    font-size: 21px;
+    display:inline;
+    font-family: "Playfair Display";
+    font-weight: 600;
+    
+}
+
+.offer-item-icon i{
+font-size: 20px;
+color: #A66D78;
+}
+
+.offer-item p{
+    color: #6F6662;
+    margin-top: 14px;
+    margin-left: 35px;
+    font-size: 16px;
+    font-weight:900;
+    line-height: 25px;
+    font-family: "Lato", sans-serif;
+    font-weight: 400;
+}
+
+.offer-card::after{
+content:"";
+position: absolute;
+
+width: 0;
+height: 0;
+
+bottom: 0;
+left: 0;
+background-color: #E8DCD6;
+;
+}
+
+.offer-card:hover::after{
+    width: 100%;
+    height: 100%;
+    transition: 1s;
+    border-radius: 15px;
+}
+
+.offer-card:hover .offer-item-icon h3{
+    color:#413b38;
+}
+
+.offer-card:hover .offer-item p{
+    color: black;
+}
+/*-----------------choose-------------------*/
+
+.choose-container{
+    width: 80%;
+    height: 650px;
+    margin:150px auto;
+    overflow: auto;
+    padding-top: 40px;
+    
+}
+
+.choose-parent1{
+float: left;
+width: 650px;
+height: 550px;
+padding-top: 80px;
+}
+
+.choose-parent1 h2{ 
+    margin-left:5px;
+    font-family: "Playfair Display";
+    font-weight: 700;
+}
+
+.choose-line{
+    margin: 5 4 40 6;
+    background-color:rgb(175, 126, 134) ;
+    height: 3px;
+    width: 80px;
+}
+
+.choose-text{
+    margin-left: 5px;
+    margin-bottom: 40;
+    font-family: "Lato", sans-serif;
+    font-weight: 400;
+    color:#57504c;
+}
+
+.choose-list{
+    margin-left: 4px;
+    list-style: none;
+    line-height: 40px;
+    font-family: "Lato", sans-serif;
+    font-weight: 400;
+    color:#57504c;
+}
+
+.choose-list li::before{
+    content: "\f00c";
+    font-weight:900 ;
+    color: rgb(175, 126, 134);
+    font-family: "Font Awesome 6 Free";
+    margin-right: 5px;
+}
+
+
+.choose-parent2{
+width: 350px;
+float:right;
+height: 520px;
+
+
+}
+
+.choose-dots{
+    margin-top: 5px;
+    margin-left:145px;
+}
+.dot{
+    display: inline-block;
+    width: 12px;
+    height: 12px;
+    background-color: rgb(175, 172, 172);
+    border-radius: 50%;
+    
+}
+
+.dot1{
+    background-color: #A66D78;
+}
+
+.dot2{
+    margin: 0 10px;
+}
+
+.dot:hover{
+    background-color: #A66D78;
+}
+
+/*-----------------------------------achievements-------------------------- */
+
+.achievements-container{
+    width: 100%;
+    height: 380px;
+    background-image: url(images/background2.jpg);
+    background-size: cover;
+    background-attachment: fixed;
+    background-position:center top;
+    background-repeat: no-repeat;
+    margin-bottom: 200px;
+}
+.achievment-parent{
+    width: 100%;
+    height: 100%;
+    margin: auto;
+    background-color: rgb(105, 92, 86,0.5);
+    overflow: auto; 
+    padding-top: 25px;
+    padding-top: 130px;
+}
+
+.achievement-item{
+    float: left;
+    width: 20%;
+    height: 100px;
+    text-align: center;
+    padding-top: 15px;
+}
+
+.achievement-item i{
+    font-size: 35px;
+    color: #efced6;
+}
+
+.achievement-item h4{
+    margin-top: 5px;
+    color: #F8EEEA;
+    font-family: "Lato", sans-serif;
+    font-weight: 700;
+}
+
+.num-achievement{
+    font-size: 20px;
+}
+
+.achievement-item1 {
+    margin-left: 6.25%;
+}
+
+.achievement-item2,.achievement-item3,.achievement-item4 {
+    margin-left: 2.5%;
+}
+
+/*---------------Pricing-----------------*/
+
+.pricing-container{
+    width: 80%;
+    margin:100px auto;
+}
+
+.pricing-container h2{
+    text-align: center;
+}
+
+.pricing-line{
+    margin:10 auto 70px  auto;
+    background-color:rgb(175, 126, 134) ;
+    height: 3px;
+    width: 60px;
+}
+.pricing-parent{
+    overflow: auto;
+}
+
+.pricing-card{
+    float: left;
+    width: 30%;
+    height: 400px;
+    border: 1px solid rgb(175, 126, 134) ;
+    border-radius: 12px;
+    position: relative;
+    z-index: 1;
+}
+
+.pricing-item{
+    padding-top: 35px;
+    position: absolute;
+    text-align: center;
+    z-index: 2;
+    width: 100%;
+    height: 100%;
+    
+}
+
+.pricing-info{
+    margin-bottom: 20px;
+    font-family: "Playfair Display";
+    font-weight: 700;
+    font-size: 23px;
+}
+
+.pricing-heading{
+font-family: "Lato", sans-serif;
+font-weight: 600;
+margin-bottom: 20px;
+
+}
+
+.pricing-item span{
+    color: #776f6c;
+}
+
+.pricing-item button{
+    margin: 15px;
+    width: 150px;
+    height: 28px;
+    color: #F8EEEA;
+    border-radius: 10px;
+    border: 1px solid #A66D78;
+    background-color: #765159;
+}
+
+.price-number{
+    margin:20px auto;
+    width: 100px;
+    height: 100px;
+    border: 1px solid #A66D78;
+    border-radius: 50%;
+}
+
+.price-number h4{
+    margin-top: 25px;
+    font-size: 30px;
+    
+}
+
+.price-number span{
+    font-size: 18px;
+}
+
+.pricing-card2{
+    margin: 0 5%;
+}
+
+.pricing-card::after{
+    content: "";
+    
+    position: absolute;
+    width: 100%;
+    height: 0;
+    top: 0;
+    left: 0; 
+
+    background-color: #E8DCD6;
+    border-radius:12px ;
+}
+
+.pricing-card:hover::after{
+    width: 100%;
+    height: 100%;
+    transition: 1s;
+}
+
+.pricing-card:hover .pricing-info{
+    color:rgb(152, 107, 115) ;
+}
+
+/*-----------------Creative team------------------*/
+
+.creative-container{
+width: 100%;
+margin:150px 0;
+height: 300px;
+background-image: url(images/background3.jpeg);
+background-position: center;
+background-attachment: fixed;
+background-repeat: no-repeat;
+background-size: cover;
+}
+
+.creative-parent{
+    width: 100%;
+    height: 100%;
+    margin: auto;
+    background-color: rgb(105, 92, 86,0.5);
+    overflow: auto;
+}
+
+.creative-item{
+    float: left;
+    width: 35%;
+    padding-top: 60px;
+    margin-left: 10%;
+    position: relative;
+    z-index: 1;
+}
+
+.creative-item p{
+    margin-top: 10px;
+    margin-left: 5px;
+    font-family: "Lato", sans-serif;
+    font-weight: 400;
+    color: #F8EEEA;
+}
+
+.person{
+    color: #d8c7cb;
+}
+
+.creative-h{
+    position: absolute;
+    z-index: 2;
+    top: 110;
+    left: 140;
+    font-family: "Playfair Display";
+    font-weight: 700;
+    color: #F8EEEA;
+}
+.creative-item img{
+    border-radius: 50%;
+
+}
+
+/*-------------------------team-------------------------*/
+.team-container{
+    width: 80%;
+    margin:150px auto; /*this container is important!! for the spaces only this div is not the parent*/
+
+}
+
+.team-container h2{
+text-align: center;
+font-family: "Playfair Display";
+    font-weight: 700;
+}
+
+.team-line{
+    margin:10 auto 70px  auto;
+    background-color:rgb(175, 126, 134) ;
+    height: 3px;
+    width: 60px;
+}
+
+
+.team-parent{
+overflow: auto;
+}
+
+.team-item{
+    float: left;
+    background-color: #E8DAD6;
+    width:28%;
+    height: 380px;
+    padding: 18px 14px;
+    text-align: center;
+    border-radius: 10px;
+    position: relative;
+}
+
+.team-item h2{
+    margin-top: 18px;
+    font-family: "Playfair Display";
+    font-weight: 700;
+    font-size: 22px;
+    color: #765159;
+}
+
+.team-item p{
+    margin-top: 10px;
+    font-family: "Lato", sans-serif;
+    font-weight: 700;
+    color: #6F6662;
+}
+
+.team-item1{
+    margin-left: 5%;
+}
+
+.team-item2{
+    margin: 0px 3%;
+}
+.team-img{
+    width: 90%;
+    height: 270px;
+    margin:auto;
+    border: 1px solid #A66D78;
+    position: relative;
+}
+
+.team-img img{
+    width:100%;
+    height: 100%;
+}
+.team-icons{
+    position:absolute;
+    top: 0; 
+    bottom:0; 
+    left:0; 
+    right:0;
+    background-color: rgb(105, 92, 86,0.5);
+    visibility: hidden;
+}
+
+.team-icons a{
+    display: block;
+    width: 30px; 
+    height: 30px;
+    background-color: #F8EEEA;
+    color: #765159;
+    margin-left: auto;   
+    
+}
+
+.team-icons i{
+line-height: 30px;
+}
+
+.team-item:hover p{
+    color: #563b41;
+}
+
+.team-item:hover h2{
+    color: #A66D78;
+}
+
+.team-item:hover .team-icons{
+    visibility: visible;
+}
+
+.team-item::after{
+    content: "";
+    
+    position: absolute;
+    width: 100%;
+    height: 0;
+    top: 0;
+    left: 0;
+
+    background-color:rgba(134, 100, 109, 0.3);
+    border-radius:12px ;
+}
+
+.team-item:hover::after{
+    width: 100%;
+    height: 100%;
+    transition: 1.5s;
+}
+
+/*---------------Experts---------------*/
+.experts-container{
+    width: 90%;
+    margin:150px auto;
+}
+
+.experts-container h2{
+    text-align: center;
+}
+
+.experts-line{
+    margin:10 auto 70px  auto;
+    background-color:rgb(175, 126, 134) ;
+    height: 3px;
+    width: 90px;
+}
+
+.experts-parent{
+    overflow: auto;
+}
+
+.experts-card{
+    width: 25%;
+    height: 480px;
+    float: left;
+    padding-top:20px;
+    border:1px solid #A66D78;
+    text-align: center;
+    background-color:#FBF4F1;
+    border-radius: 10px;
+    position: relative;
+    z-index: 1;
+}
+
+.experts-item{
+    padding: 0 5px;
+    position: absolute;
+    z-index: 2;
+}
+
+.experts-item p{
+    font-family: "Lato", sans-serif;
+    font-weight: 600;
+    line-height: 25px;
+    color: #514744;
+}
+
+.experts-item h4{
+    margin-top: 10px;
+    margin-bottom: 5px;
+    font-family: "Playfair Display";
+    font-weight: 700;
+    font-size: 20;
+    color: #A66D78;
+}
+
+.experts-item a{
+    display: inline-block;
+    margin-top: 10px;
+    text-decoration: none;
+    font-family: "Lato", sans-serif;
+    font-weight: 600;
+    color: #765159;
+}
+
+
+.experts-card1{
+    margin-left: 7.5%;
+}
+
+.experts-card2{
+margin:0 5%;
+}
+
+.experts-img img{
+    border-radius: 10px;
+}
+
+.experts-icons{
+    margin-top: 15px;
+}
+.experts-icons i{
+    margin-left: 5px;
+    color: #765159;
+}
+
+.experts-icons span{
+    margin-left: 4px;
+    font-family: "Lato", sans-serif;
+    font-weight: 600;
+    font-size: 14;
+    color:#514744;
+}
+
+.experts-card:hover h4{
+    color: #4e363a;
+}
+.experts-card::after{
+    content: "";
+    width: 100%;
+    height: 0;
+
+    top: 0;
+    left: 0;
+    background-color: rgba(134, 100, 109, 0.3);;
+    position: absolute;
+    
+    border-radius: 10px;
+    opacity: 0.5;
+}
+
+.experts-card:hover::after{
+    width: 100%;
+    height: 100%;
+    transition: 1.5s;
+}
+
+/*-----------------------footer--------------------*/
+
+.f-container{
+    width: 100%;
+    height: 400px;
+    background-color: rgb(234, 206, 211);
+}
+
+.f-item{
+    width: 50%;
+    margin: auto;
+    text-align: center;
+    padding-top: 55px;
+
+}
+
+.f-item p{
+    margin-top: 20px;
+    font-family: "Lato", sans-serif;
+    font-weight: 400;
+}
+
+.f-item img{
+    border-radius: 10px;
+}
+
+.f-icons{
+    margin-top: 25px;
+}
+
+.f-icons i{
+    display: inline-block;
+    font-size: 28px;
+    border-radius: 50%;
+    width: 40px;
+    height:40px;
+    line-height: 40px;
+    color: white;
+    background-color: #b59ca2;
+}
+
+.f-i:hover{
+background-color: #92616b;
+}
+
